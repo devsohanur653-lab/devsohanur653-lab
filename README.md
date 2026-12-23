@@ -1,36 +1,42 @@
 ## Hi, I'm Sohanur Rahman 👋
 
-**ERPNext & Frappe Developer | Workflow Automation | Full-Stack Engineer**
+**Software Developer | ERP & Garments Manufacturing**
 
-I help businesses customize ERPNext, connect their applications, and automate manual workflows using Frappe, Python, React, and NestJS. 3+ years building production ERP systems, integrations, and internal tools for clients across garments manufacturing, electronics, jewelry, healthcare, and retail.
+Software Developer with 3+ years of experience building and implementing ERPNext systems for **garments manufacturing, inventory, accounting, sales, and healthcare**. Delivered ERP solutions for **15+ clients** across Bangladesh, Iraq, and the Netherlands, from development to deployment and support.
 
-### Industries & notable client work
+### Experience
 
-• 👕 **Garments Manufacturing** — End-to-end ERP covering style master, BOM, cutting plan, sewing line tracking, QC, finishing, and export documents
+**Frappe Backend Developer** — E2Next, Baghdad, Iraq (Remote) | *October 2025 – Present*
 
-• 🔌 **Electronics (MK Electronics)** — Full ERP with POS and service-center management: device intake, diagnostics, and repair tracking
+- Built an **IVF management system** for healthcare in Iraq, cutting patient data entry time by 40%
+- Built a **sales team management system** with salesperson visit tracking and sales targets
+- Built an **AI assistant for ERPNext** that answers questions on revenue, stock, and receivables in seconds
+- Automated WhatsApp orders into ERPNext, cutting processing time from hours to under a minute
+- Configured Chart of Accounts, AR/AP, tax rules, and financial dashboards for the Iraq market
 
-• 🇳🇱 **Netherlands** — ERPNext implementation with automated VAT compliance (21% / 9% / 0% and EU reverse charge)
+**Associate Software Engineer** — Excel Technologies Ltd, Dhaka, Bangladesh | *November 2023 – October 2025*
 
-• 💎 **Diamond & Gold** — Jewelry ERP modeling diamond, metal, and gold items by design, with serial-number-level stock tracking
+- Built an end-to-end **Garments Manufacturing ERP**, replacing paper-based production tracking
+- Generated **2 million product serial numbers** and integrated them with ERPNext
+- Built **multi-warehouse inventory** with batch/serial tracking, stock valuation, and automatic reordering
+- Set up accounting and financial dashboards for 15+ clients, reducing month-end close from weeks to days
+- Automated purchase-to-pay and order-to-cash workflows; ran client servers with 99.9% uptime
 
-• 🏥 **Healthcare (IVF)** — React portal consolidating patient labs, procedures, and embryo-freezing records into one clean view
+### Key projects
 
-• 👥 **Sales** — Sales team management system with salesperson visit tracking and sales targets
+- 👕 **Garments Manufacturing ERP** (Python, Frappe, ERPNext, React) — Style master, BOM, cutting plan, sewing line tracking, QC, finishing, and export documents, with a real-time production efficiency dashboard and delivery milestone alerts
+- 👥 **Sales Team Management System** — Manages salespeople, tracks their customer visits, and monitors sales targets
+- 🏥 **IVF Management System** (React, Python, Frappe) — Patient management for IVF treatment, with REST APIs giving doctors real-time mobile access to patient data
+- 💎 **Diamond & Jewellery ERP** (Python, Frappe, ERPNext, Next.js) — Serial-number stock tracking by design, carat, and cut, with an online store synced live to ERPNext
+- 🇳🇱 **Netherlands VAT Compliance System** (Python, Frappe, ERPNext) — Automated VAT calculation for multiple rates and EU reverse charge
 
-• 🚗 **Car Wash** — Real-time management system with jack monitoring, barcode invoicing, and automated customer notifications
+### Skills
 
-### What I work with
-
-• **ERP & Backend:** ERPNext, Frappe Framework, Python, Django, FastAPI, NestJS
-
-• **Frontend:** React, Next.js, React Native
-
-• **Databases:** PostgreSQL, MySQL/MariaDB, MongoDB
-
-• **DevOps:** Docker, Docker Swarm, GitHub Actions, CI/CD
-
-• **Observability:** OpenTelemetry, Prometheus, Grafana
+- **ERP:** ERPNext / Frappe, Garments Production, BOM, Inventory, Purchase & Sales
+- **Accounting:** General Ledger, AR/AP, Cost Center, VAT, Multi-currency, Financial Reporting
+- **Development:** Python, JavaScript, Django, FastAPI, NestJS, React, Next.js
+- **Database:** PostgreSQL, MySQL
+- **DevOps:** Docker, Docker Swarm, CI/CD, GitHub Actions, AWS, Linux, Nginx, Git
 
 ### Featured public repos
 
@@ -41,12 +47,6 @@ I help businesses customize ERPNext, connect their applications, and automate ma
 • 🤖 **[e2next_ai](https://github.com/devsohanur653-lab/e2next_ai)** — MCP server exposing customer balances, ledgers, and sales summaries to AI tools.
 
 • 🔒 **[raven_guard](https://github.com/devsohanur653-lab/raven_guard)** — Role-based user-directory and DM visibility control for Raven workspaces.
-
-### Where I've worked
-
-• **E2Next** — *Frappe Backend Developer* (Oct 2025 – Present, remote) — IVF patient management system, Frappe REST APIs for a Flutter mobile app, sales team management, and an AI assistant and WhatsApp order automation for ERPNext
-
-• **Excel Technologies Ltd** — *Associate Software Engineer* (Nov 2023 – Oct 2025) — ERPNext customization for 15+ enterprise clients, Garments Manufacturing ERP, 2 million product serial numbers integrated with ERPNext, Docker Swarm deployments, and a Sales & Warranty Portal processing 500+ claims/month
 
 ### Let's connect
 

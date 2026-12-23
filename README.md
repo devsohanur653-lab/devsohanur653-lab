@@ -2,25 +2,27 @@
 
 **ERPNext & Frappe Developer | Workflow Automation | Full-Stack Engineer**
 
-I help businesses customize ERPNext, connect their applications, and automate manual workflows using Frappe, Python, React, and NestJS. 3+ years building production ERP systems, integrations, and internal tools for clients across electronics, jewelry, healthcare, and retail.
+I help businesses customize ERPNext, connect their applications, and automate manual workflows using Frappe, Python, React, and NestJS. 3+ years building production ERP systems, integrations, and internal tools for clients across garments manufacturing, electronics, jewelry, healthcare, and retail.
 
 ### Industries & notable client work
 
+• 👕 **Garments Manufacturing** — End-to-end ERP covering style master, BOM, cutting plan, sewing line tracking, QC, finishing, and export documents
+
 • 🔌 **Electronics (MK Electronics)** — Full ERP with POS and service-center management: device intake, diagnostics, and repair tracking
 
-• 🇳🇱 **Netherlands** — ERPNext implementation for a Netherlands-based client
+• 🇳🇱 **Netherlands** — ERPNext implementation with automated VAT compliance (21% / 9% / 0% and EU reverse charge)
 
 • 💎 **Diamond & Gold** — Jewelry ERP modeling diamond, metal, and gold items by design, with serial-number-level stock tracking
 
 • 🏥 **Healthcare (IVF)** — React portal consolidating patient labs, procedures, and embryo-freezing records into one clean view
 
-• 👥 **Sales** — Sales person management system for field sales tracking
+• 👥 **Sales** — Sales team management system with salesperson visit tracking and sales targets
 
 • 🚗 **Car Wash** — Real-time management system with jack monitoring, barcode invoicing, and automated customer notifications
 
 ### What I work with
 
-• **ERP & Backend:** ERPNext, Frappe Framework, Python, Django, NestJS
+• **ERP & Backend:** ERPNext, Frappe Framework, Python, Django, FastAPI, NestJS
 
 • **Frontend:** React, Next.js, React Native
 
@@ -42,9 +44,9 @@ I help businesses customize ERPNext, connect their applications, and automate ma
 
 ### Where I've worked
 
-• **E2Next** — Healthcare (IVF patient management) frontend in React, plus Frappe REST APIs for a Flutter mobile app
+• **E2Next** — *Frappe Backend Developer* (Oct 2025 – Present, remote) — IVF patient management system, Frappe REST APIs for a Flutter mobile app, sales team management, and an AI assistant and WhatsApp order automation for ERPNext
 
-• **Excel Technologies Ltd** — ERPNext customization for 15+ enterprise clients, Docker Swarm deployments, Sales & Warranty Portal processing 500+ claims/month
+• **Excel Technologies Ltd** — *Associate Software Engineer* (Nov 2023 – Oct 2025) — ERPNext customization for 15+ enterprise clients, Garments Manufacturing ERP, 2 million product serial numbers integrated with ERPNext, Docker Swarm deployments, and a Sales & Warranty Portal processing 500+ claims/month
 
 ### Let's connect
 
